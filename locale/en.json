@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Long screenshot",
+    "description": "Turn an HTML page or a PDF into one long screenshot PNG. The model calls longshot_capture with a file path: HTML is captured at its full document height by a headless Chromium, and PDF pages are rendered and stacked top to bottom. Whitespace around the content is trimmed by default, and the PNG is written into the workspace. Requires Chrome or Edge for HTML, and the Office renderer for PDF. Disabling the plugin removes the tool."
+  }
+}

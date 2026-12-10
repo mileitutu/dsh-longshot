@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "长截图",
+    "description": "把 HTML 页面或 PDF 转成一张长截图 PNG。模型调用 longshot_capture 并给出文件路径：HTML 由无头 Chromium 按整页高度截图，PDF 逐页渲染后自上而下拼接。默认自动裁掉四周空白，结果写入工作区。HTML 需要已安装的 Chrome 或 Edge，PDF 需要 Office 渲染器。停用该插件后工具即移除。"
+  }
+}

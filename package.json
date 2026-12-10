@@ -1,0 +1,37 @@
+{
+  "name": "dsh-longshot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Long screenshot for HTML and PDF: full-page capture and stitched page images.",
+  "main": "./src/host.js",
+  "exports": {
+    ".": "./src/host.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "keywords": ["deepseek-harness", "dsh", "dsh-plugin", "screenshot", "long-screenshot", "pdf"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mileitutu/dsh-longshot.git"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
