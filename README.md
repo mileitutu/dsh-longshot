@@ -2,6 +2,43 @@
 
 Turn an HTML page or a PDF into one long screenshot PNG.
 
+## Install
+
+This is a DSH bundle. Pick one of the two routes below, then start a **new
+session** so the tool reaches the agent's tool catalog.
+
+**A. From a local checkout** (recommended)
+
+```sh
+git clone https://github.com/mileitutu/dsh-longshot.git
+```
+
+Then in DSH open **Plugins → Add plugin** and point it at the cloned
+directory. The row `longshot` appears once DSH resolves the bundle.
+
+**B. As a profile dependency**
+
+Add the repository to your profile's `dependencies` and enable the bundle:
+
+```json
+{
+  "dependencies": {
+    "dsh-longshot": "github:mileitutu/dsh-longshot"
+  },
+  "dsh": {
+    "profile": { "bundles": ["dsh-longshot"] }
+  }
+}
+```
+
+Then let DSH install the profile. Route A is the one exercised by this
+package's own development; route B uses the same git-dependency mechanism
+other bundles in a profile already rely on.
+
+Verify it loaded by asking the agent for a long screenshot, or by checking
+that `longshot_capture` is in the tool catalog. To turn it off, disable the
+`longshot` row; the tool then disappears.
+
 ## What it does
 
 The plugin registers one model-facing tool, `longshot_capture`.
